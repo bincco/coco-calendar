@@ -1,12 +1,12 @@
 {
   "name": "coco-calendar",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "코코캘린더",
   "author": "coco",
   "main": "main.js",
   "scripts": {
     "start": "electron .",
-    "build": "electron-builder --win nsis"
+    "build": "electron-builder --win nsis --publish never"
   },
   "build": {
     "appId": "kr.coco.calendar",
@@ -20,10 +20,20 @@
     "win": {
       "icon": "icon.png",
       "artifactName": "CocoCalendar-Setup.${ext}"
-    }
+    },
+    "publish": [
+      {
+        "provider": "github",
+        "owner": "bincco",
+        "repo": "coco-calendar"
+      }
+    ]
   },
   "devDependencies": {
     "electron": "^45.8.2",
     "electron-builder": "^26.18.0"
+  },
+  "dependencies": {
+    "electron-updater": "^6.8.11"
   }
 }
