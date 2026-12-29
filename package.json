@@ -1,0 +1,29 @@
+{
+  "name": "coco-calendar",
+  "version": "1.0.0",
+  "description": "코코캘린더",
+  "author": "coco",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win nsis"
+  },
+  "build": {
+    "appId": "kr.coco.calendar",
+    "productName": "코코캘린더",
+    "files": [
+      "main.js",
+      "preload.js",
+      "index.html",
+      "icon.png"
+    ],
+    "win": {
+      "icon": "icon.png",
+      "artifactName": "CocoCalendar-Setup.${ext}"
+    }
+  },
+  "devDependencies": {
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0"
+  }
+}
